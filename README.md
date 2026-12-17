@@ -37,6 +37,6 @@
 
 封面根据 [RCSB PDB 4WK2](https://www.rcsb.org/structure/4WK2) 的公开坐标绘制，仅显示受体的 A、B 两条蛋白链，图中没有候选肽。方法论文和受体结构见[参考资料](docs/methods.md)。
 
-本仓库用于展示研究设计与汇总结果。候选序列、逐条评分、原始计算文件及内部实现未公开。
+本仓库用于展示研究设计与汇总结果。[完整研究仓库](https://github.com/z17834908-bot/alpha5beta1-peptide)收录候选序列、逐条评分、实现和归档。可直接查看[案例参数与判据](https://github.com/z17834908-bot/alpha5beta1-peptide/blob/main/docs/01_α5β1候选1_干实验设计与筛选流程.md)或[通用工作流与模板](https://github.com/z17834908-bot/alpha5beta1-peptide/blob/main/docs/03_通用候选肽生成与筛选工作流.md)。
 
 [^integrin]: [人整合素 α5β1 与纤连蛋白的结构研究，RCSB PDB 7NXD](https://www.rcsb.org/structure/7NXD)
